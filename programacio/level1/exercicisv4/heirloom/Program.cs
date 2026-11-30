@@ -13,7 +13,7 @@ class Program
         {
             // crear finestra
             var window = new Window("imatge", (800,600));
-            imatge = new Image("imatge.png");
+            imatge = new Image("assets/imatge.png");
             posicio = new Vector(0,0);
             
             var loop = GameLoop.Create(window.Graphics, OnUpdate, 60);

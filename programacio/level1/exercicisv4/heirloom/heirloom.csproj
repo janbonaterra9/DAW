@@ -9,6 +9,7 @@
 
   <ItemGroup>
     <PackageReference Include="Heirloom.Desktop" Version="1.0.2-beta" />
+    <PackageReference Include="OwnAudioSharp.Basic" Version="4.0.12" />
   </ItemGroup>
 
 </Project>
